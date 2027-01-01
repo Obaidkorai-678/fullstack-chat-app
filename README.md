@@ -1,12 +1,20 @@
 # 💬 Full Stack Real-Time Chat Application
 
-\<p align="center">   \<img width="100%" alt="Chat App Preview" src="[https://github.com/user-attachments/assets/e4455cea-eeed-4c50-b067-2ccb45c219ac](https://github.com/user-attachments/assets/e4455cea-eeed-4c50-b067-2ccb45c219ac)" /> \</p>
+<p align="center">
+  <img
+    width="100%"
+    alt="Chat App Preview"
+    src="https://github.com/user-attachments/assets/e4455cea-eeed-4c50-b067-2ccb45c219ac"
+  />
+</p>
 
-\<h1 align="center">Full Stack Real-Time Chat Application\</h1>
+<p align="center">
+  A modern real-time messaging platform designed to make communication seamless through instant messaging, group conversations, media sharing, and live user interactions.
+</p>
 
-\<p align="center"> A modern real-time messaging platform designed to make communication seamless through instant messaging, group conversations, media sharing, and live user interactions. \</p>
-
-\<p align="center"> React · Vite · Node.js · Express · MongoDB · Socket.IO · Cloudinary · Zustand \</p>
+<p align="center">
+  React · Vite · Node.js · Express · MongoDB · Socket.IO · Cloudinary · Zustand
+</p>
 
 \<p align="center"> Features · Real-Time Messaging · Group Chats · Authentication · Run Locally \</p>
 
